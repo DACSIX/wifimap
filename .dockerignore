@@ -1,0 +1,9 @@
+# Contexto de la raíz: solo lo usa frontend/Dockerfile (Nginx + visor).
+# Se excluye todo y se permite únicamente lo que esa imagen copia.
+# (backend/ tiene su propio .dockerignore y docker/db/ su propio contexto)
+*
+!frontend/
+!IMGCartas/
+!docker/nginx/
+frontend/Dockerfile
+**/.gitkeep

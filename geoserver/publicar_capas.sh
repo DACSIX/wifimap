@@ -30,6 +30,8 @@ GS_PASS="${GEOSERVER_ADMIN_PASSWORD:-$(leer_env GEOSERVER_ADMIN_PASSWORD)}"
 if [[ -z "$GS_PASS" ]]; then read -r -s -p "Contraseña del ADMINISTRADOR de GeoServer ('$GS_USER'): " GS_PASS; echo; fi
 
 BD_HOST="$(leer_env GEOSERVER_DB_HOST "$PGHOST")"
+# Puerto de la BD visto desde GeoServer (en Docker: 5432 interno, aunque el equipo use otro)
+BD_PORT="$(leer_env GEOSERVER_DB_PORT "$PGPORT")"
 BD_USER="$(leer_env GEOSERVER_DB_USER "$PGUSER")"
 BD_PASS="$(leer_env GEOSERVER_DB_PASSWORD)"; BD_PASS="${BD_PASS:-${PGPASSWORD:-}}"
 if [[ -z "$BD_PASS" ]]; then read -r -s -p "Contraseña de PostgreSQL para '$BD_USER' (almacén de GeoServer): " BD_PASS; echo; fi
@@ -68,10 +70,10 @@ else
   # printf (y no un heredoc) para que las barras invertidas de la contraseña lleguen intactas
   entrada() { printf '{"@key":"%s","$":"%s"}' "$1" "$(json_txt "$2")"; }
   cuerpo="$(printf '{"dataStore":{"name":"%s","description":"PostGIS %s (WiFiMap Bucaramanga)","connectionParameters":{"entry":[%s]}}}' \
-    "$(json_txt "$ALMACEN")" "$(json_txt "$PGDATABASE")" "$(IFS=,; echo "$(entrada dbtype postgis),$(entrada host "$BD_HOST"),$(entrada port "$PGPORT"),$(entrada database "$PGDATABASE"),$(entrada schema "$ESQUEMA"),$(entrada user "$BD_USER"),$(entrada passwd "$BD_PASS"),$(entrada 'Expose primary keys' true),$(entrada 'Loose bbox' true),$(entrada 'Estimated extends' false),$(entrada 'max connections' 10),$(entrada 'min connections' 1)")")"
+    "$(json_txt "$ALMACEN")" "$(json_txt "$PGDATABASE")" "$(IFS=,; echo "$(entrada dbtype postgis),$(entrada host "$BD_HOST"),$(entrada port "$BD_PORT"),$(entrada database "$PGDATABASE"),$(entrada schema "$ESQUEMA"),$(entrada user "$BD_USER"),$(entrada passwd "$BD_PASS"),$(entrada 'Expose primary keys' true),$(entrada 'Loose bbox' true),$(entrada 'Estimated extends' false),$(entrada 'max connections' 10),$(entrada 'min connections' 1)")")"
   c="$(printf '%s' "$cuerpo" | gs_json "$GS_URL/rest/workspaces/$WS/datastores")"
   [[ "$c" == "201" ]] || { echo "ERROR: no se pudo crear el almacén $ALMACEN (HTTP $c). Revise la conexión a PostgreSQL desde GeoServer." >&2; exit 1; }
-  ok "Almacén $ALMACEN creado ($BD_USER@$BD_HOST:$PGPORT/$PGDATABASE)"
+  ok "Almacén $ALMACEN creado ($BD_USER@$BD_HOST:$BD_PORT/$PGDATABASE)"
 fi
 
 # 3. Capas (feature types); GeoServer calcula la extensión a partir de los datos

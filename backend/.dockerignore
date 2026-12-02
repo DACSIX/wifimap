@@ -1,0 +1,9 @@
+# La imagen de la API no lleva credenciales, dependencias locales ni pruebas
+node_modules
+.env
+.env.*
+!.env.example
+test
+npm-debug.log*
+Dockerfile
+.dockerignore

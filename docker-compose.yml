@@ -1,0 +1,161 @@
+# =============================================================
+#  WiFiMap Bucaramanga — Docker Compose
+#
+#    docker compose up -d --build     inicia los 4 servicios
+#    docker compose down              los detiene (los volúmenes y sus datos se conservan)
+#    NUNCA use "docker compose down -v": borra la base de datos y la configuración de GeoServer.
+#
+#  Credenciales y puertos: archivo .env de esta carpeta (plantilla: .env.example). Guía: DOCKER.md
+#
+#  Red interna "wifimap_interna": los servicios se llaman por su nombre (db, geoserver, backend).
+#  Hacia el equipo solo se publica el frontend (punto de entrada). PostgreSQL, GeoServer y la API
+#  quedan además en 127.0.0.1 para administración local (pgAdmin, interfaz de GeoServer, pruebas);
+#  no son accesibles desde otros equipos.
+# =============================================================
+name: wifimap
+
+services:
+  # ---------- PostgreSQL 18 + PostGIS 3.6 + pgRouting 4.0 ----------
+  db:
+    build: ./docker/db
+    image: wifimap/db:18-3.6
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-wifiBucaramanga}
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Defina POSTGRES_PASSWORD en .env}
+      # Respaldo de database/respaldo/ que se restaura en el PRIMER arranque (volumen vacío)
+      DB_INIT_DUMP: ${DB_INIT_DUMP:-wifimap_sin_usuarios.dump}
+    volumes:
+      - pgdata:/var/lib/postgresql
+      - ./database/respaldo:/respaldo:ro
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5433}:5432"
+    healthcheck:
+      # -h 127.0.0.1: durante la inicialización PostgreSQL solo escucha por socket,
+      # así el servicio no se declara listo antes de terminar la restauración
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U \"$${POSTGRES_USER}\" -d \"$${POSTGRES_DB}\""]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 120s
+    networks: [interna]
+
+  # ---------- GeoServer 3.0.2 (imagen oficial del proyecto GeoServer / OSGeo) ----------
+  geoserver:
+    image: docker.osgeo.org/geoserver:3.0.2
+    restart: unless-stopped
+    environment:
+      # Con un directorio de datos nuevo no copia los datos de ejemplo
+      SKIP_DEMO_DATA: "true"
+      EXTRA_JAVA_OPTS: ${GEOSERVER_JAVA_OPTS:--Xms256m -Xmx1g}
+      # Solo para un GeoServer NUEVO (volumen vacío). Mientras tenga valor, la imagen
+      # REEMPLAZA los usuarios de GeoServer en cada arranque. Déjelo vacío con el
+      # directorio de datos migrado (DOCKER.md, sección 7).
+      GEOSERVER_ADMIN_PASSWORD: ${GEOSERVER_ADMIN_PASSWORD_INICIAL:-}
+    volumes:
+      - geoserver_data:/opt/geoserver_data
+    ports:
+      - "127.0.0.1:${GEOSERVER_PORT:-8083}:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS -o /dev/null http://localhost:8080/geoserver/web/wicket/resource/org.geoserver.web.GeoServerBasePage/img/logo.png || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 180s
+    networks: [interna]
+
+  # ---------- API REST (Node.js + Express) ----------
+  backend:
+    build: ./backend
+    image: wifimap/api:1.0.0
+    restart: unless-stopped
+    environment:
+      NODE_ENV: ${NODE_ENV:-production}
+      PORT: 3000
+      PUBLIC_URL: ${PUBLIC_URL:-}
+      # Un proxy de confianza delante (Nginx del servicio frontend)
+      TRUST_PROXY: 1
+      # PostgreSQL por la red interna (nombre del servicio y puerto interno)
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_NAME: ${POSTGRES_DB:-wifiBucaramanga}
+      DB_USER: ${POSTGRES_USER:-postgres}
+      DB_PASSWORD: ${POSTGRES_PASSWORD:?Defina POSTGRES_PASSWORD en .env}
+      DB_SCHEMA: public
+      DB_SSL: "false"
+      TABLA_LIMITE: LimiteMunicipal4326
+      TABLA_COMUNAS: ComunasBucaramanga4326
+      TABLA_BARRIOS: BarriosBucaramanga4326
+      TABLA_VIAS: ViasBucaramanga4326
+      TABLA_WIFI: ZonasWifi4326
+      # Autenticación
+      JWT_SECRET: ${JWT_SECRET:?Defina JWT_SECRET en .env (32+ caracteres)}
+      JWT_EXPIRES_IN: ${JWT_EXPIRES_IN:-8h}
+      BCRYPT_ROUNDS: ${BCRYPT_ROUNDS:-10}
+      USUARIOS_DEMO: ${USUARIOS_DEMO:-false}
+      REPORTES_ZONA_HORARIA: ${REPORTES_ZONA_HORARIA:-America/Bogota}
+      # GeoServer por la red interna; la cuenta de servicio solo la usa el proxy /api/ogc
+      GEOSERVER_URL: http://geoserver:8080/geoserver
+      GEOSERVER_WORKSPACE: wifimap
+      GEOSERVER_USER: ${GEOSERVER_USER:-}
+      GEOSERVER_PASSWORD: ${GEOSERVER_PASSWORD:-}
+      LAYER_LIMITE: LimiteMunicipal4326
+      LAYER_COMUNAS: ComunasBucaramanga4326
+      LAYER_BARRIOS: BarriosBucaramanga4326
+      LAYER_VIAS: ViasBucaramanga4326
+      LAYER_WIFI: ZonasWifi4326
+      LAYER_GROUP: ""
+      # Rutas
+      RUTAS_MOTOR: ${RUTAS_MOTOR:-pgrouting}
+      OSRM_URL: ${OSRM_URL:-https://router.project-osrm.org}
+      OSRM_PROFILE: driving
+      OSRM_URL_PIE: ${OSRM_URL_PIE:-https://routing.openstreetmap.de/routed-foot}
+      OSRM_PROFILE_PIE: foot
+      OSRM_URL_BICI: ${OSRM_URL_BICI:-https://routing.openstreetmap.de/routed-bike}
+      OSRM_PROFILE_BICI: bike
+      # Análisis, imagen y CORS
+      ANALISIS_RADIO_DEFECTO_M: 500
+      ANALISIS_RADIO_MAX_M: 5000
+      IMAGEN_ZONA_WIFI: /imagenes/ImagenRepresentativa.png
+      CORS_ORIGINS: ${CORS_ORIGINS:-}
+    ports:
+      - "127.0.0.1:${BACKEND_PORT:-3001}:3000"
+    depends_on:
+      db:
+        condition: service_healthy
+      geoserver:
+        condition: service_started
+    networks: [interna]
+
+  # ---------- Visor web + proxy inverso (Nginx) ----------
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    image: wifimap/frontend:1.0.0
+    restart: unless-stopped
+    ports:
+      - "${FRONTEND_BIND:-0.0.0.0}:${FRONTEND_PORT:-8090}:80"
+    depends_on:
+      backend:
+        condition: service_started
+      geoserver:
+        condition: service_started
+    networks: [interna]
+
+networks:
+  interna:
+    name: wifimap_interna
+    driver: bridge
+
+volumes:
+  # Datos de PostgreSQL (capas, vistas, red_vial, usuarios, reportes)
+  pgdata:
+    name: wifimap_pgdata
+  # Directorio de datos de GeoServer (workspace, almacén, capas, estilos, seguridad)
+  geoserver_data:
+    name: wifimap_geoserver_data

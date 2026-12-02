@@ -5,9 +5,11 @@
 RAIZ="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 ENV_FILE="${ENV_FILE:-$RAIZ/backend/.env}"
 
-# leer_env CLAVE [defecto] -> valor de backend/.env (sin comillas ni espacios)
+# leer_env CLAVE [defecto] -> valor de backend/.env (sin comillas ni espacios).
+# Una variable de entorno con el mismo nombre tiene prioridad (la usan los scripts de docker/).
 leer_env() {
-  local valor=""
+  local valor="${!1:-}"
+  if [[ -n "$valor" ]]; then printf '%s' "$valor"; return; fi
   if [[ -f "$ENV_FILE" ]]; then
     valor="$(grep -E "^[[:space:]]*$1[[:space:]]*=" "$ENV_FILE" | tail -n1 | cut -d= -f2- | tr -d '\r' \
             | sed -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//' -e 's/^"\(.*\)"$/\1/' -e "s/^'\(.*\)'$/\1/")"

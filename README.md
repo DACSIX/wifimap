@@ -70,6 +70,8 @@ ProyectoLineaB/
 │  ├─ test/       Pruebas automatizadas (node:test)
 │  └─ src/        config, routes, controllers, services, middlewares, utils
 ├─ deploy/        Plantillas de systemd (API, GeoServer) y Nginx
+├─ docker/        Imagen de la BD, Nginx, migración, respaldo y verificación (ver DOCKER.md)
+├─ docker-compose.yml
 └─ frontend/      Visor Leaflet (servido por la API)
    ├─ css/
    ├─ js/
@@ -158,6 +160,12 @@ npm run test:unit   # solo las unitarias (sin base de datos)
 ```
 
 Las pruebas de integración crean cuentas temporales y las borran al terminar.
+
+## Docker
+
+El sistema completo (PostGIS + pgRouting, GeoServer 3.0.2, API y visor con Nginx) se levanta con
+`docker compose up -d --build` y se detiene con `docker compose down`. Visor en http://localhost:8090.
+Guía completa, migración de los datos locales, respaldos y paso a la nube en [DOCKER.md](DOCKER.md).
 
 ## Despliegue
 

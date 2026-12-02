@@ -1,0 +1,30 @@
+# systemd: API + visor de WiFiMap Bucaramanga
+# Instalación (ver docs/11_despliegue.md):
+#   sudo cp deploy/wifimap-api.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now wifimap-api
+#   journalctl -u wifimap-api -f        (registro)
+#
+# Ajuste User y WorkingDirectory si el proyecto está en otra carpeta.
+# Las credenciales NO van aquí: se leen de backend/.env (permisos 600, dueño wifimap).
+[Unit]
+Description=WiFiMap Bucaramanga (API Node.js + visor Leaflet)
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=wifimap
+Group=wifimap
+WorkingDirectory=/opt/wifimap/backend
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node src/server.js
+Restart=on-failure
+RestartSec=5
+# Endurecimiento básico
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

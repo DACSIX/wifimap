@@ -1,0 +1,7 @@
+{
+  "nota": "USUARIOS DE PRUEBA para el modo demostración. Se cargan en memoria al iniciar la API mientras no exista la tabla usuario en PostGIS. No usar en producción.",
+  "usuarios": [
+    { "nombre": "Usuario Demo", "correo": "demo@wifimap.test", "password": "demo1234", "rol": "usuario" },
+    { "nombre": "Administrador Demo", "correo": "admin@wifimap.test", "password": "admin1234", "rol": "admin" }
+  ]
+}

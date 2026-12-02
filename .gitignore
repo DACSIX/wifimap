@@ -1,0 +1,39 @@
+# --- Credenciales y configuración local (NUNCA versionar) ---
+.env
+.env.*
+!.env.example
+
+# --- Node.js ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# --- Datos geográficos originales/pesados ---
+data/raw/*
+!data/raw/.gitkeep
+data/export/
+*.backup
+*.dump
+# Excepción: respaldo de la base SIN usuarios ni eventos (≈ 5 MB). Trae las 5 capas, las vistas y el
+# grafo de rutas red_vial; es lo que se restaura en el servidor (docs/11_despliegue.md).
+!database/respaldo/wifimap_sin_usuarios.dump
+
+# --- QGIS ---
+# Originales en EPSG:9377: duplican las capas 4326 (cargar_capas.sh usa la versión 4326 si faltan).
+Qgis/*9377.*
+# Vías: el .dbf pesa ~191 MB (GitHub rechaza archivos > 100 MB). La capa y el grafo van en el respaldo.
+Qgis/ViasBucaramanga*
+# Temporales
+*.qgs~
+*.qgz~
+*.aux.xml
+
+# --- Herramientas locales ---
+.claude/
+
+# --- Sistema / editores ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

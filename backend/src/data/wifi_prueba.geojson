@@ -1,0 +1,259 @@
+{
+  "type": "FeatureCollection",
+  "name": "wifi_prueba",
+  "nota": "DATOS DE PRUEBA: ubicaciones ficticias para demostración. No representan zonas WiFi reales.",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.1227,
+          7.1193
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "nombre": "[PRUEBA] Zona demo 01",
+        "tipo": "Parque",
+        "direccion": "Dato de prueba",
+        "barrio": "Por definir",
+        "comuna": "Comuna 1 (prueba)",
+        "estado": "Activa",
+        "fuente": "PRUEBA"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.118,
+          7.1255
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "nombre": "[PRUEBA] Zona demo 02",
+        "tipo": "Biblioteca",
+        "direccion": "Dato de prueba",
+        "barrio": "Por definir",
+        "comuna": "Comuna 2 (prueba)",
+        "estado": "Activa",
+        "fuente": "PRUEBA"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.1305,
+          7.114
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "nombre": "[PRUEBA] Zona demo 03",
+        "tipo": "Plaza",
+        "direccion": "Dato de prueba",
+        "barrio": "Por definir",
+        "comuna": "Comuna 3 (prueba)",
+        "estado": "Activa",
+        "fuente": "PRUEBA"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.1102,
+          7.108
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "nombre": "[PRUEBA] Zona demo 04",
+        "tipo": "Punto Vive Digital",
+        "direccion": "Dato de prueba",
+        "barrio": "Por definir",
+        "comuna": "Comuna 4 (prueba)",
+        "estado": "Inactiva",
+        "fuente": "PRUEBA"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.135,
+          7.129
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "nombre": "[PRUEBA] Zona demo 05",
+        "tipo": "Parque",
+        "direccion": "Dato de prueba",
+        "barrio": "Por definir",
+        "comuna": "Comuna 5 (prueba)",
+        "estado": "Activa",
+        "fuente": "PRUEBA"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.1065,
+          7.121
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "nombre": "[PRUEBA] Zona demo 06",
+        "tipo": "Biblioteca",
+        "direccion": "Dato de prueba",
+        "barrio": "Por definir",
+        "comuna": "Comuna 1 (prueba)",
+        "estado": "Activa",
+        "fuente": "PRUEBA"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.126,
+          7.1035
+        ]
+      },
+      "properties": {
+        "id": 7,
+        "nombre": "[PRUEBA] Zona demo 07",
+        "tipo": "Plaza",
+        "direccion": "Dato de prueba",
+        "barrio": "Por definir",
+        "comuna": "Comuna 2 (prueba)",
+        "estado": "Activa",
+        "fuente": "PRUEBA"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.115,
+          7.134
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "nombre": "[PRUEBA] Zona demo 08",
+        "tipo": "Punto Vive Digital",
+        "direccion": "Dato de prueba",
+        "barrio": "Por definir",
+        "comuna": "Comuna 3 (prueba)",
+        "estado": "Activa",
+        "fuente": "PRUEBA"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.14,
+          7.118
+        ]
+      },
+      "properties": {
+        "id": 9,
+        "nombre": "[PRUEBA] Zona demo 09",
+        "tipo": "Parque",
+        "direccion": "Dato de prueba",
+        "barrio": "Por definir",
+        "comuna": "Comuna 4 (prueba)",
+        "estado": "Inactiva",
+        "fuente": "PRUEBA"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.101,
+          7.113
+        ]
+      },
+      "properties": {
+        "id": 10,
+        "nombre": "[PRUEBA] Zona demo 10",
+        "tipo": "Biblioteca",
+        "direccion": "Dato de prueba",
+        "barrio": "Por definir",
+        "comuna": "Comuna 5 (prueba)",
+        "estado": "Activa",
+        "fuente": "PRUEBA"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.12,
+          7.098
+        ]
+      },
+      "properties": {
+        "id": 11,
+        "nombre": "[PRUEBA] Zona demo 11",
+        "tipo": "Plaza",
+        "direccion": "Dato de prueba",
+        "barrio": "Por definir",
+        "comuna": "Comuna 1 (prueba)",
+        "estado": "Activa",
+        "fuente": "PRUEBA"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.132,
+          7.1385
+        ]
+      },
+      "properties": {
+        "id": 12,
+        "nombre": "[PRUEBA] Zona demo 12",
+        "tipo": "Punto Vive Digital",
+        "direccion": "Dato de prueba",
+        "barrio": "Por definir",
+        "comuna": "Comuna 2 (prueba)",
+        "estado": "Activa",
+        "fuente": "PRUEBA"
+      }
+    }
+  ]
+}

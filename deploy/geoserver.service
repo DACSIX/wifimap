@@ -1,0 +1,28 @@
+# systemd: GeoServer (distribución "Platform Independent Binary", Jetty incluido)
+#   sudo cp deploy/geoserver.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now geoserver
+#
+# Debe escuchar SOLO en 127.0.0.1:8080 (el exterior no llega a GeoServer; la API lo consulta localmente).
+# Eso se fija en /opt/geoserver/start.ini (ver docs/11_despliegue.md, paso 4.5):
+#   jetty.http.host=127.0.0.1
+#   jetty.http.port=8080
+# Ajuste GEOSERVER_HOME / GEOSERVER_DATA_DIR si lo instaló en otra carpeta.
+[Unit]
+Description=GeoServer (WiFiMap Bucaramanga)
+After=network-online.target postgresql.service
+
+[Service]
+Type=simple
+User=geoserver
+Group=geoserver
+Environment=GEOSERVER_HOME=/opt/geoserver
+Environment=GEOSERVER_DATA_DIR=/opt/geoserver/data_dir
+Environment="JAVA_OPTS=-Xms256m -Xmx1g"
+WorkingDirectory=/opt/geoserver
+ExecStart=/opt/geoserver/bin/startup.sh
+ExecStop=/opt/geoserver/bin/shutdown.sh
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

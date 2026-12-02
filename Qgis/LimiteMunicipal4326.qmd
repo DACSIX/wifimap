@@ -1,0 +1,76 @@
+<!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
+<qgis version="3.40.10-Bratislava">
+  <identifier>Municipio, Distrito y Area no municipalizada</identifier>
+  <parentidentifier></parentidentifier>
+  <language>SPA</language>
+  <type>dataset</type>
+  <title>Municipio, Distrito y Area no municipalizada</title>
+  <abstract>La Base de Datos Geográfica ET contiene los límites de las entidades territoriales, producto del proceso de deslinde aprobado por el competente, fijados o modificados por estos (Asamblea departamental, Congreso de la República de Colombia) y elevado a normatividad: Ordenanza, Ley o Decreto. Se representan sobre cartografía del Instituto Geográfico Agustín Codazzi - IGAC acorde con la Ley 1447 de 2011 y su Decreto Reglamentario 1170 de 2015. Para los Distritos la definición y modificación de sus límites está estipulado en la Ley 1617 de 2013. Las áreas No Municipalizadas, hacen parte de la división territorial, pero no son entidades territoriales (artículo 285 y 286 de la Constitución Política de Colombia, 1991).
+
+La publicación de los límites de las entidades territoriales y de frontera tienen como fin dar cumplimiento a las Ley 1447 de 2011 en su Articulo 11 sobre Deslindes de Entidades Territoriales y la Ley 1712 de 2014 sobre la Transparencia y del Derecho de Acceso a la Información Pública Nacional.</abstract>
+  <keywords vocabulary="Buscar claves">
+    <keyword>Líneas Limítrofes de las Entidades Territoriales</keyword>
+    <keyword>Municipios</keyword>
+    <keyword>Areas no municipalizadas</keyword>
+    <keyword>Límite</keyword>
+    <keyword>República de Colombia</keyword>
+    <keyword>Distritos</keyword>
+    <keyword>Línea</keyword>
+    <keyword>Entidades Territoriales</keyword>
+    <keyword>Límites Entidades Territoriales</keyword>
+  </keywords>
+  <keywords vocabulary="gmd:topicCategory">
+    <keyword>Líneas Limítrofes de las Entidades Territoriales</keyword>
+    <keyword>Límite</keyword>
+    <keyword>Línea</keyword>
+    <keyword>Límites Entidades Territoriales</keyword>
+  </keywords>
+  <contact>
+    <contactAddress>
+      <type></type>
+      <address>Carrera 30 # 48 – 51 – Sede Central</address>
+      <city>Bogotá D.C.</city>
+      <administrativearea>Bogotá D.C.</administrativearea>
+      <postalcode>111321</postalcode>
+      <country>CO</country>
+    </contactAddress>
+    <name>IGAC</name>
+    <organization>Instituto Geográfico Agustín Codazzi - IGAC - Subdirección de Geografía</organization>
+    <position></position>
+    <voice>+ 57 1 3694000</voice>
+    <fax></fax>
+    <email>contactenos@igac.gov.co</email>
+    <role></role>
+  </contact>
+  <links/>
+  <history>1. Se procede a digitalizar el límite sobre cartografía oficial IGAC de acuerdo a la descripción contenida en la normativa vigente ( ley, ordenanza o decreto). 2. Se verifica el trazado, utilizando cartografía antigua e imágenes (análogas y/o digitales), para identificar posibles cambios de toponimia. 3. Se revisa Topología y coincidencia de vértices con los puntos de concurso de otros municipios. 4. Se procede a su publicación.</history>
+  <dates>
+    <date type="Created" value="2025-04-25T00:00:00"/>
+    <date type="Published" value="2024-04-30T00:00:00"/>
+  </dates>
+  <fees></fees>
+  <constraints type="Limitaciones de uso">La información de límites de entidades territoriales suministrada por el IGAC, se entrega bajo licencia abierta estándar "Creative Commons CC BY 4.0", la cual describe sus condiciones de uso en el siguiente enlace: https://creativecommons.org/licenses/by/4.0/deed.es. Con esta licencia, el usuario podrá utilizar los datos entregados sin restricción, teniendo en cuentaque deberá dar los créditos de autor al IGAC, y cada vez que sea entregada a terceros deberá indicar si se ha realizado algún cambio a los datos iniciales.Por otro lado, con respecto a los límites de frontera con otros países, estos están siendo objeto de mesas de trabajo interinstitucionales con la Dirección de Soberanía Territorial de la Cancillería Colombiana. Por tal motivo, la información entregada tiene la siguiente restricción: “No es apropiada su aplicación para la ubicación exacta de puntos ni para el cálculo de áreas y distancias”.</constraints>
+  <encoding></encoding>
+  <crs>
+    <spatialrefsys nativeFormat="Wkt">
+      <wkt>PROJCRS["MAGNA-SIRGAS 2018 / Origen-Nacional",BASEGEOGCRS["MAGNA-SIRGAS 2018",DATUM["Marco Geocentrico Nacional de Referencia 2018",ELLIPSOID["GRS 1980",6378137,298.257222101,LENGTHUNIT["metre",1]]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",20046]],CONVERSION["Colombia Transverse Mercator",METHOD["Transverse Mercator",ID["EPSG",9807]],PARAMETER["Latitude of natural origin",4,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",-73,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["Scale factor at natural origin",0.9992,SCALEUNIT["unity",1],ID["EPSG",8805]],PARAMETER["False easting",5000000,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",2000000,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["northing (N)",north,ORDER[1],LENGTHUNIT["metre",1]],AXIS["easting (E)",east,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Cadastre, topographic mapping."],AREA["Colombia - onshore and offshore. Includes San Andres y Providencia, Malpelo Islands, Roncador Bank, Serrana Bank and Serranilla Bank."],BBOX[-4.23,-84.77,15.51,-66.87]],ID["EPSG",9377]]</wkt>
+      <proj4>+proj=tmerc +lat_0=4 +lon_0=-73 +k=0.9992 +x_0=5000000 +y_0=2000000 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs</proj4>
+      <srsid>63408</srsid>
+      <srid>520003408</srid>
+      <authid>EPSG:9377</authid>
+      <description>MAGNA-SIRGAS 2018 / Origen-Nacional</description>
+      <projectionacronym>tmerc</projectionacronym>
+      <ellipsoidacronym>EPSG:7019</ellipsoidacronym>
+      <geographicflag>false</geographicflag>
+    </spatialrefsys>
+  </crs>
+  <extent>
+    <spatial minx="-81.76681499999999403" maxz="0" minz="0" crs="" miny="-4.24840499999999999" maxx="-66.67291799999999569" maxy="13.53459600000000052" dimensions="2"/>
+    <temporal>
+      <period>
+        <start>2024-04-30T05:00:00Z</start>
+        <end></end>
+      </period>
+    </temporal>
+  </extent>
+</qgis>

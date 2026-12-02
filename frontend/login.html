@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iniciar sesión · WiFiMap Bucaramanga</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="login-page">
+    <section class="login-hero">
+      <div class="brand"><div class="brand-logo">📶</div> WiFiMap Bucaramanga</div>
+      <div>
+        <h1>Encuentra la zona WiFi gratuita más cercana</h1>
+        <p>Aplicación Web GIS para consultar, analizar y llegar a las zonas WiFi públicas de Bucaramanga.</p>
+        <div class="hero-features">
+          <div class="hero-feature"><b>🔎 Búsqueda</b>Por nombre, barrio o comuna</div>
+          <div class="hero-feature"><b>📍 Cercanía</b>Zonas a 500 m de tu ubicación</div>
+          <div class="hero-feature"><b>🧭 Rutas</b>Cómo llegar por la red vial</div>
+          <div class="hero-feature"><b>📊 Reportes</b>Historial de tus consultas</div>
+        </div>
+      </div>
+      <div class="hero-foot">PostGIS · GeoServer · Node.js · Leaflet — Universidad de la Amazonia</div>
+    </section>
+
+    <section class="login-side">
+      <div class="login-card">
+        <h2 id="title">Bienvenido</h2>
+        <p class="sub" id="subtitle">Inicia sesión para usar análisis, rutas y reportes.</p>
+
+        <div class="tabs">
+          <button class="tab active" data-tab="login" type="button">Iniciar sesión</button>
+          <button class="tab" data-tab="registro" type="button">Registrarse</button>
+        </div>
+
+        <form id="authForm" novalidate>
+          <div class="field" id="fieldNombre" hidden>
+            <label for="nombre">Nombre completo</label>
+            <input class="input" id="nombre" name="nombre" autocomplete="name" placeholder="Tu nombre" />
+          </div>
+          <div class="field">
+            <label for="correo">Correo electrónico</label>
+            <input class="input" id="correo" name="correo" type="email" autocomplete="email" placeholder="tu@correo.com" required />
+          </div>
+          <div class="field">
+            <label for="password">Contraseña</label>
+            <input class="input" id="password" name="password" type="password" autocomplete="current-password" placeholder="Mínimo 6 caracteres" required />
+          </div>
+          <div class="form-msg" id="msg"></div>
+          <button class="btn btn-primary btn-block" id="submitBtn" type="submit">Entrar</button>
+        </form>
+
+        <div class="divider">o</div>
+        <button class="btn btn-ghost btn-block" id="guestBtn" type="button">Continuar como invitado</button>
+
+        <div class="status-pill"><span class="dot" id="apiDot"></span><span id="apiText">Comprobando API…</span></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

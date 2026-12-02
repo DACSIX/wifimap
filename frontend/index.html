@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WiFiMap Bucaramanga</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.Default.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.draw/1.0.4/leaflet.draw.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Encabezado: título, búsqueda y usuario -->
+  <header class="app-header">
+    <div class="brand">
+      <div class="brand-logo">📶</div>
+      <div>WiFiMap Bucaramanga<small>Zonas WiFi gratuitas · Visor Web GIS</small></div>
+    </div>
+    <div class="header-search">
+      <span class="ico">🔎</span>
+      <input id="searchInput" placeholder="Buscar zona WiFi, barrio, comuna o vía…" autocomplete="off" />
+      <div class="search-results" id="searchResults"></div>
+    </div>
+    <div class="user-box">
+      <div class="avatar" id="avatar">?</div>
+      <span class="name" id="userName"></span>
+      <button class="btn" id="authBtn" type="button">Salir</button>
+    </div>
+  </header>
+
+  <!-- Barra lateral de herramientas -->
+  <nav class="rail">
+    <button class="rail-btn" data-panel="capas"><span class="i">🗂️</span>Capas</button>
+    <button class="rail-btn" data-panel="zonas"><span class="i">📶</span>Zonas</button>
+    <button class="rail-btn" data-panel="analisis"><span class="i">🎯</span>Análisis</button>
+    <button class="rail-btn" data-panel="rutas"><span class="i">🧭</span>Rutas</button>
+    <button class="rail-btn" data-panel="reportes"><span class="i">📊</span>Reportes</button>
+    <button class="rail-btn" data-panel="info"><span class="i">ℹ️</span>Info</button>
+  </nav>
+
+  <!-- Paneles -->
+  <aside class="panel" id="panel-capas">
+    <h3>Capas <button class="close">×</button></h3>
+    <p class="desc">Activa o desactiva las capas y ajusta su transparencia. Haz clic en el mapa para consultar las capas WMS activas.</p>
+    <div class="section-title">Mapa base</div>
+    <label class="layer-row"><input type="radio" name="base" value="osm" checked /> OpenStreetMap</label>
+    <label class="layer-row"><input type="radio" name="base" value="sat" /> Imagen satelital (Esri)</label>
+    <div class="section-title">Capa temática (API REST · GeoJSON · PostGIS)</div>
+    <label class="layer-row"><input type="checkbox" id="chkWifi" checked /><span class="swatch" style="background:#16a34a"></span> Zonas WiFi <span class="tag tag-ok" id="tagWifi">PostGIS</span></label>
+    <label class="layer-row sub"><input type="checkbox" id="chkCluster" checked /> Agrupar puntos cercanos (clúster)</label>
+    <div class="section-title">GeoServer · WMS (workspace wifimap)</div>
+    <div id="wmsList"><div class="empty">Cargando capas…</div></div>
+    <div class="section-title">GeoServer · WFS (entidades vectoriales)</div>
+    <label class="layer-row"><input type="checkbox" id="chkWfsComunas" /><span class="swatch" style="background:linear-gradient(90deg,#ede9fe,#5b21b6)"></span> Comunas por población <span class="tag tag-info">WFS</span></label>
+  </aside>
+
+  <aside class="panel" id="panel-zonas">
+    <h3>Zonas WiFi <button class="close">×</button></h3>
+    <p class="desc">Capa GeoJSON servida por la API desde PostGIS. Filtra, cambia la simbología y haz clic en una zona para ubicarla.</p>
+    <div class="field">
+      <label for="fTexto">Buscar en la capa</label>
+      <input class="input" id="fTexto" placeholder="Nombre, dirección, barrio…" autocomplete="off" />
+    </div>
+    <div class="filter-grid">
+      <div class="field"><label for="fZona">Zona</label><select class="input" id="fZona"><option value="">Todas</option></select></div>
+      <div class="field"><label for="fEstado">Ubicación</label><select class="input" id="fEstado"><option value="">Todas</option></select></div>
+    </div>
+    <div class="field"><label for="fComuna">Comuna</label><select class="input" id="fComuna"><option value="">Todas</option></select></div>
+    <div class="field">
+      <label for="fColor">Colorear por</label>
+      <select class="input" id="fColor">
+        <option value="estado">Estado de la ubicación</option>
+        <option value="zona">Zona de la fuente</option>
+      </select>
+    </div>
+    <button class="btn btn-ghost btn-block" id="btnLimpiarFiltros" type="button">Limpiar filtros</button>
+    <div class="section-title" id="zonasResumen">Zonas</div>
+    <div id="zonasList"></div>
+  </aside>
+
+  <aside class="panel" id="panel-analisis">
+    <h3>Análisis espacial <button class="close">×</button></h3>
+    <p class="desc">Operaciones calculadas en PostGIS (distancias y áreas reales en metros) y verificadas en el navegador con Turf.js.</p>
+    <div class="seg" id="segAnalisis">
+      <button type="button" data-tool="buffer" class="active">Buffer</button>
+      <button type="button" data-tool="cercanas">Cercanía</button>
+      <button type="button" data-tool="area">Área</button>
+      <button type="button" data-tool="territorio">Territorio</button>
+    </div>
+
+    <section class="tool-sec" data-sec="buffer">
+      <p class="hint">Área de influencia alrededor de un punto: zonas WiFi dentro del radio y barrios y comunas que intersecta.</p>
+      <div class="field">
+        <label for="radio">Radio: <b id="radioVal">500</b> m</label>
+        <input type="range" id="radio" min="100" max="3000" step="50" value="500" />
+      </div>
+      <button class="btn btn-primary btn-block" id="btnGeo" type="button">📍 Desde mi ubicación</button>
+      <button class="btn btn-ghost btn-block mt8" id="btnClickMap" type="button">🖱️ Elegir punto en el mapa</button>
+      <p class="hint mt8">También puedes usar “Analizar alrededor” en la ventana de una zona WiFi.</p>
+    </section>
+
+    <section class="tool-sec" data-sec="cercanas" hidden>
+      <p class="hint">Proximidad: las zonas WiFi más cercanas a un punto (vecino más cercano con índice espacial).</p>
+      <div class="field">
+        <label for="numCercanas">Cantidad de zonas</label>
+        <select class="input" id="numCercanas"><option>3</option><option selected>5</option><option>10</option></select>
+      </div>
+      <button class="btn btn-primary btn-block" id="btnCercaGeo" type="button">📍 Desde mi ubicación</button>
+      <button class="btn btn-ghost btn-block mt8" id="btnCercaClick" type="button">🖱️ Elegir punto en el mapa</button>
+    </section>
+
+    <section class="tool-sec" data-sec="area" hidden>
+      <p class="hint">Dibuja un área: se calcula su superficie, perímetro y centroide, y su intersección con zonas WiFi, barrios y comunas.</p>
+      <button class="btn btn-primary btn-block" id="btnDibPoligono" type="button">⬠ Dibujar polígono</button>
+      <button class="btn btn-ghost btn-block mt8" id="btnDibRect" type="button">▭ Dibujar rectángulo</button>
+    </section>
+
+    <section class="tool-sec" data-sec="territorio" hidden>
+      <p class="hint">Indicadores por territorio a partir de las vistas espaciales de PostGIS.</p>
+      <label class="layer-row"><input type="radio" name="indicador" value="" checked /> Ninguno</label>
+      <label class="layer-row"><input type="radio" name="indicador" value="num_zonas" /> Zonas WiFi por comuna</label>
+      <label class="layer-row"><input type="radio" name="indicador" value="zonas_por_10k_hab" /> Zonas por cada 10 000 habitantes</label>
+      <label class="layer-row"><input type="radio" name="indicador" value="acceso" /> Distancia de cada barrio a la zona más cercana</label>
+    </section>
+
+    <button class="btn btn-ghost btn-block mt8" id="btnClear" type="button">Limpiar análisis</button>
+    <div class="section-title">Resultados</div>
+    <div id="analisisRes"><div class="empty">Aún no hay análisis.</div></div>
+  </aside>
+
+  <aside class="panel" id="panel-rutas">
+    <h3>Cálculo de rutas <button class="close">×</button></h3>
+    <p class="desc">Recorrido real por la red vial hasta una zona WiFi con el motor de rutas propio (pgRouting sobre la capa de vías), los barrios que atraviesa y las zonas WiFi que hay en el camino.</p>
+    <div class="seg seg-3" id="segModo">
+      <button type="button" data-modo="pie" class="active">🚶 A pie</button>
+      <button type="button" data-modo="bici">🚲 Bicicleta</button>
+      <button type="button" data-modo="carro">🚗 Carro</button>
+    </div>
+    <div class="field">
+      <label for="rOrigen">Origen</label>
+      <div class="ruta-punto"><span class="ruta-pin a">A</span><input class="input" id="rOrigen" placeholder="Elige el punto de partida" readonly /></div>
+      <div class="btn-par">
+        <button class="btn btn-ghost" id="btnOrigenGeo" type="button">📍 Mi ubicación</button>
+        <button class="btn btn-ghost" id="btnOrigenClick" type="button">🖱️ En el mapa</button>
+      </div>
+    </div>
+    <div class="field">
+      <label for="rDestino">Destino</label>
+      <div class="ruta-punto"><span class="ruta-pin b">B</span><select class="input" id="rDestino"><option value="">Selecciona una zona WiFi…</option></select></div>
+      <div class="btn-par"><button class="btn btn-ghost" id="btnDestinoClick" type="button">🖱️ Otro punto en el mapa</button></div>
+    </div>
+    <button class="btn btn-primary btn-block" id="btnRuta" type="button">🧭 Calcular ruta</button>
+    <button class="btn btn-ghost btn-block mt8" id="btnRutaCercana" type="button">⚡ Ir a la zona WiFi más cercana por calles</button>
+    <button class="btn btn-ghost btn-block mt8" id="btnRutaLimpiar" type="button">Limpiar ruta</button>
+    <p class="hint mt8">También puedes usar “Cómo llegar” en la ventana de una zona WiFi. Arrastra el marcador A o B para recalcular.</p>
+    <div class="section-title">Resultado</div>
+    <div id="rutaRes"><div class="empty">Aún no hay ruta.</div></div>
+  </aside>
+
+  <aside class="panel" id="panel-reportes">
+    <h3>Reportes <button class="close">×</button></h3>
+    <p class="desc">Eventos guardados en la tabla <b>REPORTE</b> de PostGIS: quién consultó, qué elemento o análisis, dónde (geometría) y cuándo.</p>
+    <div class="seg seg-4" id="segReportes" hidden>
+      <button type="button" data-vista="resumen" class="active">Resumen</button>
+      <button type="button" data-vista="eventos">Eventos</button>
+      <button type="button" data-vista="usuarios">Usuarios</button>
+      <button type="button" data-vista="mios">Mías</button>
+    </div>
+    <div class="rep-filtros" id="repFiltros" hidden>
+      <div class="filter-grid">
+        <div class="field"><label for="repDesde">Desde</label><input class="input" type="date" id="repDesde" /></div>
+        <div class="field"><label for="repHasta">Hasta</label><input class="input" type="date" id="repHasta" /></div>
+      </div>
+      <div class="filter-grid" id="repFiltrosEventos" hidden>
+        <div class="field"><label for="repTipo">Tipo de evento</label><select class="input" id="repTipo"><option value="">Todos</option></select></div>
+        <div class="field"><label for="repUsuario">Usuario</label><input class="input" id="repUsuario" placeholder="Nombre o correo" autocomplete="off" /></div>
+      </div>
+      <button class="btn btn-ghost btn-block" id="btnRepAplicar" type="button">Aplicar filtros</button>
+    </div>
+    <section class="rep-vista" data-vista="mios"><div id="misReportes"><div class="empty">Cargando…</div></div></section>
+    <section class="rep-vista" data-vista="resumen" hidden>
+      <div id="repResumen"><div class="empty">Cargando…</div></div>
+      <div class="btn-par">
+        <button class="btn btn-ghost" id="btnRepMapa" type="button">🗺️ Ver en el mapa</button>
+        <button class="btn btn-ghost" id="btnRepCsv" type="button">⬇️ CSV</button>
+        <button class="btn btn-ghost" id="btnRepGeojson" type="button">⬇️ GeoJSON</button>
+      </div>
+    </section>
+    <section class="rep-vista" data-vista="eventos" hidden>
+      <div id="repEventos"></div>
+      <button class="btn btn-ghost btn-block mt8" id="btnRepMas" type="button" hidden>Cargar más</button>
+    </section>
+    <section class="rep-vista" data-vista="usuarios" hidden><div id="repUsuarios"></div></section>
+  </aside>
+
+  <aside class="panel" id="panel-info">
+    <h3>Estado del sistema <button class="close">×</button></h3>
+    <p class="desc">Componentes de la arquitectura Web GIS.</p>
+    <div id="infoBox"><div class="empty">Cargando…</div></div>
+  </aside>
+
+  <div id="map"></div>
+  <div class="test-banner" id="testBanner" hidden>⚠️ Datos de prueba — no corresponden a zonas WiFi reales</div>
+  <div class="toast" id="toast"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.draw/1.0.4/leaflet.draw.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Turf.js/7.2.0/turf.min.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

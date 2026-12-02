@@ -1,0 +1,1862 @@
+{
+  "type": "FeatureCollection",
+  "name": "wifi_bucaramanga",
+  "metadata": {
+    "descripcion": "Ubicaciones puntuales de zonas WiFi públicas de Bucaramanga. No representan área de cobertura.",
+    "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+    "url": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+    "crs": "EPSG:4326",
+    "geocodificacion": "OpenStreetMap (Nominatim + Overpass), © OpenStreetMap contributors, ODbL 1.0",
+    "generado": "2026-12-02T10:35:47.154Z"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.134155,
+          7.152949
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "id_fuente": 4,
+        "nombre": "Plaza de Mercado Alberto Rueda Norte",
+        "direccion": "Cl. 17 N # 14",
+        "barrio": "Kennedy",
+        "zona": "Norte",
+        "latitud": 7.152949,
+        "longitud": -73.134155,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_cruce",
+        "precision_m": 80,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "Kennedy",
+        "coincide_barrio": true,
+        "dist_barrio_m": 135,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.135292,
+          7.151063
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "id_fuente": 5,
+        "nombre": "Cancha Kennedy Norte",
+        "direccion": "Cra. 10 # Cl. 16N",
+        "barrio": "Kennedy",
+        "zona": "Norte",
+        "latitud": 7.151063,
+        "longitud": -73.135292,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_cruce",
+        "precision_m": 80,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "Kennedy",
+        "coincide_barrio": true,
+        "dist_barrio_m": 121,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.140607,
+          7.149983
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "id_fuente": 6,
+        "nombre": "Cancha María Paz Norte",
+        "direccion": "Cra. 5 # Cl. 17",
+        "barrio": "María Paz",
+        "zona": "Norte",
+        "latitud": 7.149983,
+        "longitud": -73.140607,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_cruce",
+        "precision_m": 80,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "María Paz",
+        "coincide_barrio": true,
+        "dist_barrio_m": 194,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.14241,
+          7.150861
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "id_fuente": 8,
+        "nombre": "Cancha El Tejar Norte",
+        "direccion": "Cl. 19 # Cra. 10",
+        "barrio": "Betania",
+        "zona": "Norte",
+        "latitud": 7.150861,
+        "longitud": -73.14241,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_cruce",
+        "precision_m": 80,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "Betania",
+        "coincide_barrio": true,
+        "dist_barrio_m": 50,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.123818,
+          7.1297
+        ]
+      },
+      "properties": {
+        "id": 17,
+        "id_fuente": 17,
+        "nombre": "San Francisco - Zona del Calzado",
+        "direccion": "Cl. 19 # 22-2",
+        "barrio": "San Francisco",
+        "zona": "San Francisco",
+        "latitud": 7.1297,
+        "longitud": -73.123818,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_placa",
+        "precision_m": 40,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "San Francisco Alto",
+        "coincide_barrio": true,
+        "dist_barrio_m": 215,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.122203,
+          7.139033
+        ]
+      },
+      "properties": {
+        "id": 18,
+        "id_fuente": 18,
+        "nombre": "Colegio Santander",
+        "direccion": "Cl. 9 # 25-103",
+        "barrio": "Universidad",
+        "zona": "San Francisco",
+        "latitud": 7.139033,
+        "longitud": -73.122203,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 50,
+        "dist_metodos_m": 66,
+        "lugar_osm": "Colegio Santander (amenity/school, way/689570805)",
+        "barrio_osm": "Universidad",
+        "coincide_barrio": true,
+        "dist_barrio_m": 474,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.118769,
+          7.137596
+        ]
+      },
+      "properties": {
+        "id": 19,
+        "id_fuente": 19,
+        "nombre": "Colegio Tecnológico",
+        "direccion": "Cl. 10 # 28-77",
+        "barrio": "Universidad",
+        "zona": "San Francisco",
+        "latitud": 7.137596,
+        "longitud": -73.118769,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_placa",
+        "precision_m": 40,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "Puerto Rico",
+        "coincide_barrio": false,
+        "dist_barrio_m": 171,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.117943,
+          7.136006
+        ]
+      },
+      "properties": {
+        "id": 20,
+        "id_fuente": 20,
+        "nombre": "Estadio Alfonso López",
+        "direccion": "Cra. 30 # 12-24",
+        "barrio": "Universidad",
+        "zona": "San Francisco",
+        "latitud": 7.136006,
+        "longitud": -73.117943,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_placa",
+        "precision_m": 40,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "Universidad",
+        "coincide_barrio": true,
+        "dist_barrio_m": 127,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.12914,
+          7.13666
+        ]
+      },
+      "properties": {
+        "id": 21,
+        "id_fuente": 21,
+        "nombre": "Parque Cristo Rey",
+        "direccion": "Cl. 10 # 17-18",
+        "barrio": "Comuneros",
+        "zona": "San Francisco",
+        "latitud": 7.13666,
+        "longitud": -73.12914,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 50,
+        "dist_metodos_m": 57,
+        "lugar_osm": "Parque Cristo Rey (leisure/park, way/475565227)",
+        "barrio_osm": "Modelo",
+        "coincide_barrio": false,
+        "dist_barrio_m": 341,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.125527,
+          7.13031
+        ]
+      },
+      "properties": {
+        "id": 22,
+        "id_fuente": 22,
+        "nombre": "Glorieta Parque San Francisco",
+        "direccion": "Bvr. Santander # 20-22",
+        "barrio": "San Francisco",
+        "zona": "San Francisco",
+        "latitud": 7.13031,
+        "longitud": -73.125527,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_placa",
+        "precision_m": 40,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "San Francisco Bajo",
+        "coincide_barrio": true,
+        "dist_barrio_m": 114,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.124257,
+          7.13504
+        ]
+      },
+      "properties": {
+        "id": 23,
+        "id_fuente": 23,
+        "nombre": "Plaza de Mercado San Francisco",
+        "direccion": "Cl. 12 # Cra. 22 esquina",
+        "barrio": "Mutualidad",
+        "zona": "San Francisco",
+        "latitud": 7.13504,
+        "longitud": -73.124257,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 50,
+        "dist_metodos_m": 84,
+        "lugar_osm": "Plaza de Mercado de San Francisco (amenity/marketplace, way/1428875422)",
+        "barrio_osm": "Mutualidad",
+        "coincide_barrio": true,
+        "dist_barrio_m": 297,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.120179,
+          7.137676
+        ]
+      },
+      "properties": {
+        "id": 24,
+        "id_fuente": 24,
+        "nombre": "Glorieta Caballo Simón Bolívar",
+        "direccion": "Cra. 27 # Cl. 10",
+        "barrio": "Universidad",
+        "zona": "San Francisco",
+        "latitud": 7.137676,
+        "longitud": -73.120179,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_cruce",
+        "precision_m": 80,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "Universidad",
+        "coincide_barrio": true,
+        "dist_barrio_m": 213,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.119788,
+          7.118826
+        ]
+      },
+      "properties": {
+        "id": 25,
+        "id_fuente": 25,
+        "nombre": "Parque Bolívar",
+        "direccion": "Cra. 23 # 37-1",
+        "barrio": "Bolívar",
+        "zona": "Oriente",
+        "latitud": 7.118826,
+        "longitud": -73.119788,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 50,
+        "dist_metodos_m": 67,
+        "lugar_osm": "Parque Simón Bolívar (leisure/park, way/585245701)",
+        "barrio_osm": "Bolívar",
+        "coincide_barrio": true,
+        "dist_barrio_m": 203,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.119079,
+          7.125207
+        ]
+      },
+      "properties": {
+        "id": 26,
+        "id_fuente": 26,
+        "nombre": "Parque de los Niños",
+        "direccion": "Cl. 31 # 26",
+        "barrio": "Antonia Santos Centro",
+        "zona": "Oriente",
+        "latitud": 7.125207,
+        "longitud": -73.119079,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 50,
+        "dist_metodos_m": 83,
+        "lugar_osm": "Parque de Los Niños (leisure/park, way/1360365487)",
+        "barrio_osm": "Antonia Santos",
+        "coincide_barrio": true,
+        "dist_barrio_m": null,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 28,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.107703,
+          7.125614
+        ]
+      },
+      "properties": {
+        "id": 28,
+        "id_fuente": 28,
+        "nombre": "Centro Recreativo Las Américas",
+        "direccion": "Cl. 35 # 42-14",
+        "barrio": "Álvarez",
+        "zona": "Oriente",
+        "latitud": 7.125614,
+        "longitud": -73.107703,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_cruce",
+        "precision_m": 80,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "El Prado",
+        "coincide_barrio": false,
+        "dist_barrio_m": 287,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.106957,
+          7.125105
+        ]
+      },
+      "properties": {
+        "id": 29,
+        "id_fuente": 29,
+        "nombre": "Parque Bosque Encantado",
+        "direccion": "Cra. 41 # 21-9",
+        "barrio": "Álvarez",
+        "zona": "Oriente",
+        "latitud": 7.125105,
+        "longitud": -73.106957,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "lugar_osm",
+        "precision_m": 210,
+        "dist_metodos_m": null,
+        "lugar_osm": "Parque Metropolitano Bosque Encantado (leisure/park, way/848918445)",
+        "barrio_osm": "Álvarez",
+        "coincide_barrio": true,
+        "dist_barrio_m": 353,
+        "observaciones": "Misma dirección que el punto 47 | Las vías de la dirección no se cruzan en OSM (separadas > 120 m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.110538,
+          7.134235
+        ]
+      },
+      "properties": {
+        "id": 30,
+        "id_fuente": 30,
+        "nombre": "Glorieta Estadio Alfonso López",
+        "direccion": "Cl. 14 # 34-45",
+        "barrio": "San Alonso",
+        "zona": "Oriente",
+        "latitud": 7.134235,
+        "longitud": -73.110538,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_placa",
+        "precision_m": 40,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "Los Pinos",
+        "coincide_barrio": false,
+        "dist_barrio_m": 717,
+        "observaciones": "El PDF dice 'Glorieta Estadio Alfonso López'; la web dice 'Glorieta Estadio Américo Montanini'"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 31,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.122178,
+          7.122522
+        ]
+      },
+      "properties": {
+        "id": 31,
+        "id_fuente": 31,
+        "nombre": "Parque Antonia Santos",
+        "direccion": "Cra. 22 # 31",
+        "barrio": "Antonia Santos Centro",
+        "zona": "Oriente",
+        "latitud": 7.122522,
+        "longitud": -73.122178,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 50,
+        "dist_metodos_m": 131,
+        "lugar_osm": "Parque Antonia Santos (leisure/park, way/361174422)",
+        "barrio_osm": "Antonia Santos",
+        "coincide_barrio": true,
+        "dist_barrio_m": null,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 32,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.112525,
+          7.126727
+        ]
+      },
+      "properties": {
+        "id": 32,
+        "id_fuente": 32,
+        "nombre": "Plaza de Mercado Guarín",
+        "direccion": "Cra. 33 # 32",
+        "barrio": "Álvarez",
+        "zona": "Oriente",
+        "latitud": 7.126727,
+        "longitud": -73.112525,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 50,
+        "dist_metodos_m": 85,
+        "lugar_osm": "Plaza de Mercado Guarin (amenity/marketplace, way/1376349631)",
+        "barrio_osm": "Quinta Diana",
+        "coincide_barrio": false,
+        "dist_barrio_m": 558,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.105123,
+          7.130099
+        ]
+      },
+      "properties": {
+        "id": 35,
+        "id_fuente": 35,
+        "nombre": "Canchas La Quebrada",
+        "direccion": "Cra. 51 # 32",
+        "barrio": "Albania",
+        "zona": "Oriente",
+        "latitud": 7.130099,
+        "longitud": -73.105123,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_cruce",
+        "precision_m": 80,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "Álvarez",
+        "coincide_barrio": false,
+        "dist_barrio_m": 84,
+        "observaciones": "El PDF dice barrio 'Albania'; la web dice 'Albaniarez'"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 36,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.134402,
+          7.130652
+        ]
+      },
+      "properties": {
+        "id": 36,
+        "id_fuente": 36,
+        "nombre": "Barrio Gaitán",
+        "direccion": "Cl. 16 # 9-91",
+        "barrio": "Gaitán",
+        "zona": "Occidente",
+        "latitud": 7.130652,
+        "longitud": -73.134402,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_placa",
+        "precision_m": 40,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "Gaitán",
+        "coincide_barrio": true,
+        "dist_barrio_m": 235,
+        "observaciones": "Solo en el PDF (no aparece en la web)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 37,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.134398,
+          7.12232
+        ]
+      },
+      "properties": {
+        "id": 37,
+        "id_fuente": 37,
+        "nombre": "Parque Girardot",
+        "direccion": "Cra. 6 # 24-50",
+        "barrio": "Girardot",
+        "zona": "Occidente",
+        "latitud": 7.12232,
+        "longitud": -73.134398,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 50,
+        "dist_metodos_m": 86,
+        "lugar_osm": "Parque de Girardot (leisure/park, way/556624285)",
+        "barrio_osm": "Girardot",
+        "coincide_barrio": true,
+        "dist_barrio_m": 5,
+        "observaciones": "Solo en el PDF (no aparece en la web)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 40,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.13392,
+          7.114047
+        ]
+      },
+      "properties": {
+        "id": 40,
+        "id_fuente": 40,
+        "nombre": "Centro de Salud La Joya",
+        "direccion": "Cl. 41 # 4-52",
+        "barrio": "Alfonso López",
+        "zona": "Occidente",
+        "latitud": 7.114047,
+        "longitud": -73.13392,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_placa",
+        "precision_m": 40,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "Alfonso López",
+        "coincide_barrio": true,
+        "dist_barrio_m": 237,
+        "observaciones": "Solo en el PDF (no aparece en la web)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 41,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.141166,
+          7.101465
+        ]
+      },
+      "properties": {
+        "id": 41,
+        "id_fuente": 41,
+        "nombre": "Parque Múltiple Campo Hermoso",
+        "direccion": "Cl. 47 # 12OE-32",
+        "barrio": "Campo Hermoso",
+        "zona": "Occidente",
+        "latitud": 7.101465,
+        "longitud": -73.141166,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_cruce",
+        "precision_m": 120,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "1° de Mayo",
+        "coincide_barrio": false,
+        "dist_barrio_m": 682,
+        "observaciones": "Solo en el PDF (no aparece en la web) | Cruce virtual: las vías no se tocan en OSM"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 42,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.137527,
+          7.108779
+        ]
+      },
+      "properties": {
+        "id": 42,
+        "id_fuente": 42,
+        "nombre": "Parque de la Vida",
+        "direccion": "Cl. 45 # 1-73",
+        "barrio": "Campo Hermoso",
+        "zona": "Occidente",
+        "latitud": 7.108779,
+        "longitud": -73.137527,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 301,
+        "dist_metodos_m": 301,
+        "lugar_osm": "Parque de La Vida (leisure/park, way/556649184)",
+        "barrio_osm": "Campo Hermoso",
+        "coincide_barrio": true,
+        "dist_barrio_m": 236,
+        "observaciones": "Solo en el PDF (no aparece en la web) | Lugar y dirección difieren 301 m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 44,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.12465,
+          7.121899
+        ]
+      },
+      "properties": {
+        "id": 44,
+        "id_fuente": 44,
+        "nombre": "Parque Centenario",
+        "direccion": "Cl. 31 # 18-2",
+        "barrio": "Centro",
+        "zona": "Centro",
+        "latitud": 7.121899,
+        "longitud": -73.12465,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 50,
+        "dist_metodos_m": 76,
+        "lugar_osm": "Parque Centenario (leisure/park, way/118230481)",
+        "barrio_osm": "Centro",
+        "coincide_barrio": true,
+        "dist_barrio_m": 322,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 45,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.129418,
+          7.117424
+        ]
+      },
+      "properties": {
+        "id": 45,
+        "id_fuente": 45,
+        "nombre": "Paseo del Comercio 1",
+        "direccion": "Cl. 35 # 12",
+        "barrio": "García Rovira",
+        "zona": "Centro",
+        "latitud": 7.117424,
+        "longitud": -73.129418,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_cruce",
+        "precision_m": 120,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "García Rovira",
+        "coincide_barrio": true,
+        "dist_barrio_m": 21,
+        "observaciones": "Cruce virtual: las vías no se tocan en OSM"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 48,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.130077,
+          7.116913
+        ]
+      },
+      "properties": {
+        "id": 48,
+        "id_fuente": 48,
+        "nombre": "Parque García Rovira",
+        "direccion": "Cra. 11 # 35",
+        "barrio": "San Alonso",
+        "zona": "Centro",
+        "latitud": 7.116913,
+        "longitud": -73.130077,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 50,
+        "dist_metodos_m": 54,
+        "lugar_osm": "Parque Principal García Rovira (leisure/park, way/90958062)",
+        "barrio_osm": "García Rovira",
+        "coincide_barrio": false,
+        "dist_barrio_m": 2227,
+        "observaciones": "A 2227 m del centro del barrio indicado"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 49,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.128056,
+          7.113523
+        ]
+      },
+      "properties": {
+        "id": 49,
+        "id_fuente": 49,
+        "nombre": "Parque Romero",
+        "direccion": "Cl. 45 # 12",
+        "barrio": "García Rovira",
+        "zona": "Centro",
+        "latitud": 7.113523,
+        "longitud": -73.128056,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 50,
+        "dist_metodos_m": 30,
+        "lugar_osm": "Parque Romero (leisure/park, way/90958054)",
+        "barrio_osm": "García Rovira",
+        "coincide_barrio": true,
+        "dist_barrio_m": 464,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 50,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.114826,
+          7.114997
+        ]
+      },
+      "properties": {
+        "id": 50,
+        "id_fuente": 50,
+        "nombre": "Parque Turbay",
+        "direccion": "Cra. 27A # 49-39",
+        "barrio": "Sotomayor",
+        "zona": "Cabecera",
+        "latitud": 7.114997,
+        "longitud": -73.114826,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 41,
+        "dist_metodos_m": 77,
+        "lugar_osm": "Parque Gabriel Turbay (leisure/park, way/214553061)",
+        "barrio_osm": "Nuevo Sotomayor",
+        "coincide_barrio": true,
+        "dist_barrio_m": 263,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 51,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.112841,
+          7.106524
+        ]
+      },
+      "properties": {
+        "id": 51,
+        "id_fuente": 51,
+        "nombre": "Parque Las Mercedes",
+        "direccion": "Cra. 28 # 63",
+        "barrio": "Las Mercedes",
+        "zona": "Cabecera",
+        "latitud": 7.106524,
+        "longitud": -73.112841,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 47,
+        "dist_metodos_m": 28,
+        "lugar_osm": "Parque Las Mercedes Conucos (leisure/park, way/1318843548)",
+        "barrio_osm": "Mercedes",
+        "coincide_barrio": true,
+        "dist_barrio_m": null,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 52,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.110493,
+          7.112552
+        ]
+      },
+      "properties": {
+        "id": 52,
+        "id_fuente": 52,
+        "nombre": "Parque Calle 52",
+        "direccion": "Cl. 52A # 33 esquina",
+        "barrio": "Antiguo Campestre",
+        "zona": "Cabecera",
+        "latitud": 7.112552,
+        "longitud": -73.110493,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_cruce",
+        "precision_m": 80,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "Campestre",
+        "coincide_barrio": true,
+        "dist_barrio_m": null,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 53,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.11043,
+          7.116597
+        ]
+      },
+      "properties": {
+        "id": 53,
+        "id_fuente": 53,
+        "nombre": "Cuadra Play",
+        "direccion": "Cra. 34 # 48-13",
+        "barrio": "Cabecera del Llano",
+        "zona": "Cabecera",
+        "latitud": 7.116597,
+        "longitud": -73.11043,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_placa",
+        "precision_m": 40,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "Cabecera del Llano",
+        "coincide_barrio": true,
+        "dist_barrio_m": 247,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 54,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.112499,
+          7.119578
+        ]
+      },
+      "properties": {
+        "id": 54,
+        "id_fuente": 54,
+        "nombre": "Parque Las Palmas",
+        "direccion": "Cra. 29 # 44-74",
+        "barrio": "Sotomayor",
+        "zona": "Cabecera",
+        "latitud": 7.119578,
+        "longitud": -73.112499,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 49,
+        "dist_metodos_m": 105,
+        "lugar_osm": "Parque de Las Palmas (leisure/park, way/214805720)",
+        "barrio_osm": "Mejoras Públicas",
+        "coincide_barrio": false,
+        "dist_barrio_m": 320,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 55,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.110201,
+          7.118642
+        ]
+      },
+      "properties": {
+        "id": 55,
+        "id_fuente": 55,
+        "nombre": "Parque San Pío",
+        "direccion": "Cra. 33 # 45",
+        "barrio": "Cabecera del Llano",
+        "zona": "Cabecera",
+        "latitud": 7.118642,
+        "longitud": -73.110201,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 50,
+        "dist_metodos_m": 141,
+        "lugar_osm": "Parque San Pío (leisure/park, way/557205877)",
+        "barrio_osm": "Cabecera del Llano",
+        "coincide_barrio": true,
+        "dist_barrio_m": 204,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 56,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.107873,
+          7.123779
+        ]
+      },
+      "properties": {
+        "id": 56,
+        "id_fuente": 56,
+        "nombre": "Parque Los Leones",
+        "direccion": "Cl. 47 # 4",
+        "barrio": "Cabecera del Llano",
+        "zona": "Cabecera",
+        "latitud": 7.123779,
+        "longitud": -73.107873,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "lugar_osm",
+        "precision_m": 121,
+        "dist_metodos_m": null,
+        "lugar_osm": "Parque de Los Leones (leisure/park, way/471973767)",
+        "barrio_osm": "El Prado",
+        "coincide_barrio": false,
+        "dist_barrio_m": 668,
+        "observaciones": "El cruce de vías cae fuera del municipio"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 57,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.116432,
+          7.100004
+        ]
+      },
+      "properties": {
+        "id": 57,
+        "id_fuente": 57,
+        "nombre": "Centro Recreativo La Victoria",
+        "direccion": "Cra. 18 # 67-2",
+        "barrio": "La Victoria",
+        "zona": "La Concordia, Ciudadela y Mutis",
+        "latitud": 7.100004,
+        "longitud": -73.116432,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_placa",
+        "precision_m": 40,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "La Victoria",
+        "coincide_barrio": true,
+        "dist_barrio_m": 72,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 59,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.118472,
+          7.113132
+        ]
+      },
+      "properties": {
+        "id": 59,
+        "id_fuente": 59,
+        "nombre": "Parque y Plaza La Concordia",
+        "direccion": "Cra. 21 # 50-10",
+        "barrio": "La Concordia",
+        "zona": "La Concordia, Ciudadela y Mutis",
+        "latitud": 7.113132,
+        "longitud": -73.118472,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_placa",
+        "precision_m": 40,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "La Concordia",
+        "coincide_barrio": true,
+        "dist_barrio_m": 101,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 60,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.114633,
+          7.103909
+        ]
+      },
+      "properties": {
+        "id": 60,
+        "id_fuente": 60,
+        "nombre": "Parque La Ceiba",
+        "direccion": "Cra. 17 # 64-05",
+        "barrio": "La Ceiba",
+        "zona": "La Concordia, Ciudadela y Mutis",
+        "latitud": 7.103909,
+        "longitud": -73.114633,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 344,
+        "dist_metodos_m": 344,
+        "lugar_osm": "Parque La Ceiba (leisure/park, way/1388609749)",
+        "barrio_osm": "La Ceiba",
+        "coincide_barrio": true,
+        "dist_barrio_m": 135,
+        "observaciones": "Lugar y dirección difieren 344 m"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 62,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.121998,
+          7.107678
+        ]
+      },
+      "properties": {
+        "id": 62,
+        "id_fuente": 62,
+        "nombre": "Calle de los Estudiantes",
+        "direccion": "Cl. 55 # 14",
+        "barrio": "Real de Minas",
+        "zona": "La Concordia, Ciudadela y Mutis",
+        "latitud": 7.107678,
+        "longitud": -73.121998,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_cruce",
+        "precision_m": 80,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "Aeropuerto",
+        "coincide_barrio": false,
+        "dist_barrio_m": 618,
+        "observaciones": "Misma dirección que el punto 76"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 63,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.121613,
+          7.10617
+        ]
+      },
+      "properties": {
+        "id": 63,
+        "id_fuente": 63,
+        "nombre": "Parque de los Sueños",
+        "direccion": "Cl. 56 & Diag. 14A",
+        "barrio": "Real de Minas",
+        "zona": "La Concordia, Ciudadela y Mutis",
+        "latitud": 7.10617,
+        "longitud": -73.121613,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "lugar_osm",
+        "precision_m": 101,
+        "dist_metodos_m": null,
+        "lugar_osm": "Parque de Los Sueños (leisure/park, way/563151353)",
+        "barrio_osm": "Ciudadela Real de Minas",
+        "coincide_barrio": true,
+        "dist_barrio_m": 502,
+        "observaciones": "Vía de cruce no encontrada en OSM"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 64,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.126329,
+          7.098178
+        ]
+      },
+      "properties": {
+        "id": 64,
+        "id_fuente": 64,
+        "nombre": "Parque Ciudad Bolívar",
+        "direccion": "Cl. 64 # 10E",
+        "barrio": "Real de Minas",
+        "zona": "La Concordia, Ciudadela y Mutis",
+        "latitud": 7.098178,
+        "longitud": -73.126329,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "lugar_osm",
+        "precision_m": 90,
+        "dist_metodos_m": null,
+        "lugar_osm": "Parque Ciudad Bolívar (leisure/park, way/1389116940)",
+        "barrio_osm": "Comuna 7 - La Ciudadela",
+        "coincide_barrio": false,
+        "dist_barrio_m": 543,
+        "observaciones": "Las vías de la dirección no se cruzan en OSM (separadas > 120 m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 65,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.121293,
+          7.103623
+        ]
+      },
+      "properties": {
+        "id": 65,
+        "id_fuente": 65,
+        "nombre": "Parque Las Cigarras",
+        "direccion": "Av. Bucarosa # Cl. 60",
+        "barrio": "Real de Minas",
+        "zona": "La Concordia, Ciudadela y Mutis",
+        "latitud": 7.103623,
+        "longitud": -73.121293,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "lugar_osm",
+        "precision_m": 106,
+        "dist_metodos_m": null,
+        "lugar_osm": "Parque de Las Cigarras (leisure/park, way/240014284)",
+        "barrio_osm": "Ciudadela Real de Minas",
+        "coincide_barrio": true,
+        "dist_barrio_m": 373,
+        "observaciones": "Solo en el PDF (no aparece en la web) | Vía principal no encontrada en OSM (av bucarosa)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 67,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.143619,
+          7.091296
+        ]
+      },
+      "properties": {
+        "id": 67,
+        "id_fuente": 67,
+        "nombre": "Parque Estoraques",
+        "direccion": "Cra. 43 # 58A-33",
+        "barrio": "Estoraques",
+        "zona": "La Concordia, Ciudadela y Mutis",
+        "latitud": 7.091296,
+        "longitud": -73.143619,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "lugar_osm",
+        "precision_m": 67,
+        "dist_metodos_m": null,
+        "lugar_osm": "Parque Estoraques (leisure/park, way/1387514378)",
+        "barrio_osm": "Estoraques",
+        "coincide_barrio": true,
+        "dist_barrio_m": 123,
+        "observaciones": "Solo en el PDF (no aparece en la web) | Las vías de la dirección no se cruzan en OSM (separadas > 120 m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 68,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.137853,
+          7.095818
+        ]
+      },
+      "properties": {
+        "id": 68,
+        "id_fuente": 68,
+        "nombre": "Cancha Barrio Manzanares",
+        "direccion": "Cl. 60 # 19W",
+        "barrio": "Manzanares",
+        "zona": "La Concordia, Ciudadela y Mutis",
+        "latitud": 7.095818,
+        "longitud": -73.137853,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_cruce",
+        "precision_m": 80,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "Manzanares",
+        "coincide_barrio": true,
+        "dist_barrio_m": 183,
+        "observaciones": "Solo en el PDF (no aparece en la web)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 69,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.133655,
+          7.093308
+        ]
+      },
+      "properties": {
+        "id": 69,
+        "id_fuente": 69,
+        "nombre": "Parque Monterredondo",
+        "direccion": "Cl. 65 # 10W",
+        "barrio": "Monterredondo",
+        "zona": "La Concordia, Ciudadela y Mutis",
+        "latitud": 7.093308,
+        "longitud": -73.133655,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 50,
+        "dist_metodos_m": 103,
+        "lugar_osm": "Parque Monterredondo (leisure/park, way/552441450)",
+        "barrio_osm": "Monterredondo",
+        "coincide_barrio": true,
+        "dist_barrio_m": 107,
+        "observaciones": "Solo en el PDF (no aparece en la web)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 70,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.12906,
+          7.098041
+        ]
+      },
+      "properties": {
+        "id": 70,
+        "id_fuente": 70,
+        "nombre": "Parque Las Ardillas",
+        "direccion": "Cra. 3W # 62",
+        "barrio": "Mutis",
+        "zona": "La Concordia, Ciudadela y Mutis",
+        "latitud": 7.098041,
+        "longitud": -73.12906,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 50,
+        "dist_metodos_m": 55,
+        "lugar_osm": "Parque de las Ardillas (leisure/park, way/1388133189)",
+        "barrio_osm": "Los Héroes",
+        "coincide_barrio": false,
+        "dist_barrio_m": 328,
+        "observaciones": "Solo en el PDF (no aparece en la web)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 71,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.122269,
+          7.099464
+        ]
+      },
+      "properties": {
+        "id": 71,
+        "id_fuente": 71,
+        "nombre": "Parque Los Canelos",
+        "direccion": "Cra. 8 # 63-02",
+        "barrio": "Los Canelos",
+        "zona": "La Concordia, Ciudadela y Mutis",
+        "latitud": 7.099464,
+        "longitud": -73.122269,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "lugar_osm",
+        "precision_m": 90,
+        "dist_metodos_m": null,
+        "lugar_osm": "Parque Los Canelos (leisure/park, way/1388652252)",
+        "barrio_osm": "Ciudad Bolívar",
+        "coincide_barrio": false,
+        "dist_barrio_m": null,
+        "observaciones": "Solo en el PDF (no aparece en la web) | Las vías de la dirección no se cruzan en OSM (separadas > 120 m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 72,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.118855,
+          7.097612
+        ]
+      },
+      "properties": {
+        "id": 72,
+        "id_fuente": 72,
+        "nombre": "Cancha Pablo VI",
+        "direccion": "Cra. 11 # 67-50",
+        "barrio": "Pablo VI",
+        "zona": "La Concordia, Ciudadela y Mutis",
+        "latitud": 7.097612,
+        "longitud": -73.118855,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_placa",
+        "precision_m": 40,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "La Victoria",
+        "coincide_barrio": false,
+        "dist_barrio_m": 140,
+        "observaciones": "Solo en el PDF (no aparece en la web)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 73,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.111562,
+          7.098065
+        ]
+      },
+      "properties": {
+        "id": 73,
+        "id_fuente": 73,
+        "nombre": "San Martín - Parque Extremo",
+        "direccion": "Cra. 27A # 28",
+        "barrio": "San Martín",
+        "zona": "Sur",
+        "latitud": 7.098065,
+        "longitud": -73.111562,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "lugar_osm",
+        "precision_m": 137,
+        "dist_metodos_m": null,
+        "lugar_osm": "Parque Extremo (leisure/sports_centre, way/122993681)",
+        "barrio_osm": "San Martín",
+        "coincide_barrio": true,
+        "dist_barrio_m": 146,
+        "observaciones": "Dirección de tipo centro para un punto clasificado en la Zona Sur | Las vías de la dirección no se cruzan en OSM (separadas > 120 m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 74,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.107162,
+          7.092203
+        ]
+      },
+      "properties": {
+        "id": 74,
+        "id_fuente": 74,
+        "nombre": "Cancha Diamante 1",
+        "direccion": "Cl. 105 # 30-40",
+        "barrio": "Diamante 1",
+        "zona": "Sur",
+        "latitud": 7.092203,
+        "longitud": -73.107162,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_placa",
+        "precision_m": 40,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "Diamante I",
+        "coincide_barrio": true,
+        "dist_barrio_m": 80,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 75,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.12002,
+          7.088742
+        ]
+      },
+      "properties": {
+        "id": 75,
+        "id_fuente": 75,
+        "nombre": "Parque Fontana",
+        "direccion": "Cra. 18 # 98-01",
+        "barrio": "Fontana",
+        "zona": "Sur",
+        "latitud": 7.088742,
+        "longitud": -73.12002,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "verificado",
+        "metodo_geocodificacion": "lugar_osm+direccion",
+        "precision_m": 50,
+        "dist_metodos_m": 40,
+        "lugar_osm": "Parque Caminódromo Fontana (leisure/park, way/550911466)",
+        "barrio_osm": "Fontana",
+        "coincide_barrio": true,
+        "dist_barrio_m": 183,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 77,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.119685,
+          7.088953
+        ]
+      },
+      "properties": {
+        "id": 77,
+        "id_fuente": 77,
+        "nombre": "Parque Caminódromo Fontana Real",
+        "direccion": "Cl. 98 # 18-04",
+        "barrio": "Fontana Real",
+        "zona": "Sur",
+        "latitud": 7.088953,
+        "longitud": -73.119685,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "direccion_placa",
+        "precision_m": 40,
+        "dist_metodos_m": null,
+        "lugar_osm": null,
+        "barrio_osm": "Fontana",
+        "coincide_barrio": true,
+        "dist_barrio_m": 243,
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 78,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.118243,
+          7.076313
+        ]
+      },
+      "properties": {
+        "id": 78,
+        "id_fuente": 78,
+        "nombre": "Parque Cristal Alto",
+        "direccion": "Cra. 19A # 12-3",
+        "barrio": "Cristal Alto",
+        "zona": "Sur",
+        "latitud": 7.076313,
+        "longitud": -73.118243,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "lugar_osm",
+        "precision_m": 52,
+        "dist_metodos_m": null,
+        "lugar_osm": "Parque Cristal Alto (leisure/park, way/1539828756)",
+        "barrio_osm": "Cristal Alto",
+        "coincide_barrio": true,
+        "dist_barrio_m": 215,
+        "observaciones": "Las vías de la dirección no se cruzan en OSM (separadas > 120 m)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 79,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.12922,
+          7.088588
+        ]
+      },
+      "properties": {
+        "id": 79,
+        "id_fuente": 79,
+        "nombre": "Terminal de Transportes de Bucaramanga",
+        "direccion": "Transv. Metropolitana",
+        "barrio": "",
+        "zona": "Sur",
+        "latitud": 7.088588,
+        "longitud": -73.12922,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "lugar_osm",
+        "precision_m": 254,
+        "dist_metodos_m": null,
+        "lugar_osm": "Terminal de Transportes de Bucaramanga (amenity/bus_station, way/1319885176)",
+        "barrio_osm": "Coaviconsa",
+        "coincide_barrio": null,
+        "dist_barrio_m": null,
+        "observaciones": "Dirección sin número de placa; barrio vacío en la fuente | Dirección sin cruce de vías interpretable"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 80,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.106316,
+          7.101107
+        ]
+      },
+      "properties": {
+        "id": 80,
+        "id_fuente": 80,
+        "nombre": "Monumento a la Hormiga - Neomundo",
+        "direccion": "Transv. 93 - Viaducto La Flora",
+        "barrio": "El Tejar",
+        "zona": "Sur",
+        "latitud": 7.101107,
+        "longitud": -73.106316,
+        "fuente": "Alcaldía de Bucaramanga - Oficina Asesora TIC, \"BGA +conectada\" (PDF)",
+        "url_fuente": "https://www.bucaramanga.gov.co/atencion-y-servicios-a-la-ciudadania/zonas-wifi/",
+        "fecha_consulta": "2026-12-02",
+        "estado_geocodificacion": "aproximado",
+        "metodo_geocodificacion": "lugar_osm",
+        "precision_m": 25,
+        "dist_metodos_m": null,
+        "lugar_osm": "Monumento a La Hormiga (tourism/artwork, node/6932935099)",
+        "barrio_osm": "El Tejar",
+        "coincide_barrio": true,
+        "dist_barrio_m": 191,
+        "observaciones": "Dirección sin número de placa | Dirección sin cruce de vías interpretable"
+      }
+    }
+  ]
+}
